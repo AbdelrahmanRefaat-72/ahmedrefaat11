@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Ahmed Refaat Elsayed | Professional Accountant</title>
+    <meta name="description" content="Professional portfolio of Ahmed Refaat Elsayed, a skilled Accountant with 5+ years of experience in financial accounting, reporting, payroll, and Microsoft Dynamics ERP. Based in Saudi Arabia.">
+    <meta name="keywords" content="Ahmed Refaat, Accountant, Saudi Arabia, Al Jawf, Financial Reporting, General Ledger, Payroll, Microsoft Dynamics ERP, SATC">
+    <meta name="author" content="Ahmed Refaat Elsayed">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Ahmed Refaat Elsayed | Professional Accountant">
+    <meta property="og:description" content="Professional portfolio of Ahmed Refaat Elsayed, a skilled Accountant with 5+ years of experience in financial accounting, reporting, payroll, and Microsoft Dynamics ERP.">
+    <meta property="og:image" content="./images/profile.jpg">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Ahmed Refaat Elsayed | Professional Accountant">
+    <meta property="twitter:description" content="Professional portfolio of Ahmed Refaat Elsayed, a skilled Accountant with 5+ years of experience.">
+    <meta property="twitter:image" content="./images/profile.jpg">
+
+    <!-- Fonts (Poppins for English, Cairo for Arabic) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dark-theme">
+    <!-- Background Elements -->
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <span class="logo-icon"><i class="fa-solid fa-calculator"></i></span>
+                <span class="logo-text">AR<span class="accent">.</span></span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="#home" class="nav-link active" data-i18n="nav-home">Home</a></li>
+                    <li><a href="#about" class="nav-link" data-i18n="nav-about">About</a></li>
+                    <li><a href="#expertise" class="nav-link" data-i18n="nav-expertise">Expertise</a></li>
+                    <li><a href="#skills" class="nav-link" data-i18n="nav-skills">Skills</a></li>
+                    <li><a href="#experience" class="nav-link" data-i18n="nav-experience">Experience</a></li>
+                    <li><a href="#edu-certs" class="nav-link" data-i18n="nav-edu-certs">Education</a></li>
+                    <li><a href="#contact" class="nav-link" data-i18n="nav-contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <!-- Language Toggle Button -->
+                <button class="action-btn lang-toggle" id="lang-toggle" aria-label="Toggle Language" title="Switch Language">
+                    <i class="fa-solid fa-globe"></i>
+                    <span class="lang-label">العربية</span>
+                </button>
+                
+                <!-- Theme Toggle Button -->
+                <button class="action-btn theme-toggle" id="theme-toggle" aria-label="Toggle Theme" title="Toggle Theme">
+                    <i class="fa-solid fa-sun icon-light"></i>
+                    <i class="fa-solid fa-moon icon-dark"></i>
+                </button>
+                
+                <!-- Mobile Menu Button -->
+                <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Nav Overlay -->
+    <div class="mobile-nav-overlay" id="mobile-nav-overlay">
+        <ul class="mobile-menu-links">
+            <li><a href="#home" class="mobile-link" data-i18n="nav-home">Home</a></li>
+            <li><a href="#about" class="mobile-link" data-i18n="nav-about">About</a></li>
+            <li><a href="#expertise" class="mobile-link" data-i18n="nav-expertise">Expertise</a></li>
+            <li><a href="#skills" class="mobile-link" data-i18n="nav-skills">Skills</a></li>
+            <li><a href="#experience" class="mobile-link" data-i18n="nav-experience">Experience</a></li>
+            <li><a href="#edu-certs" class="mobile-link" data-i18n="nav-edu-certs">Education</a></li>
+            <li><a href="#contact" class="mobile-link" data-i18n="nav-contact">Contact</a></li>
+        </ul>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="section-container hero-container">
+                <div class="hero-content">
+                    <span class="welcome-tag" data-i18n="hero-welcome">Welcome to my Portfolio</span>
+                    <h1 class="hero-title" data-i18n="hero-name">Ahmed Refaat Elsayed</h1>
+                    <div class="hero-subtitle">
+                        <span data-i18n="hero-iam">I am a specialized</span> 
+                        <span class="typing-text" id="typing-text">Accountant</span>
+                    </div>
+                    <p class="hero-description" data-i18n="hero-desc">
+                        Accountant with more than five years of professional experience in accounting operations, financial reporting, ERP systems, and administrative support. Dedicated to accuracy, continuous improvement, and helping organizations make informed financial decisions.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="mailto:ahmedrefaat11996@gmail.com" class="btn btn-primary" data-i18n="btn-contact">Contact Me</a>
+                        <a href="#" class="btn btn-secondary" id="cv-download-btn" download>
+                            <span data-i18n="btn-cv">Download CV</span>
+                            <i class="fa-solid fa-download"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image-container">
+                    <div class="profile-image-container">
+                        <div class="profile-image-wrapper">
+                            <img src="images/profile.jpg" alt="Ahmed Refaat Elsayed Portrait" class="profile-image" id="profile-pic">
+                        </div>
+                        <div class="image-accent-ring"></div>
+                        <div class="experience-badge animate-float">
+                            <span class="badge-num" id="experience-counter">0</span>
+                            <span class="badge-text" data-i18n="badge-exp">Years of Exp.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <a href="#about" class="scroll-down-btn" aria-label="Scroll Down">
+                <i class="fa-solid fa-chevron-down animate-bounce"></i>
+            </a>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="about-section scroll-reveal">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-subtitle" data-i18n="about-subtitle">My Biography</span>
+                    <h2 class="section-title" data-i18n="about-title">About Me</h2>
+                    <div class="section-divider"></div>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-info-card glass-card">
+                        <h3 class="card-inner-title" data-i18n="about-curr-emp-title">Current Role & Details</h3>
+                        <div class="info-list">
+                            <div class="info-item">
+                                <span class="info-label" data-i18n="about-curr-emp">Current Employer</span>
+                                <span class="info-val">SATC (Al Sebq Al Arabi Trading & Contracting)</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label" data-i18n="about-period">Employment Period</span>
+                                <span class="info-val" data-i18n="about-period-val">June 2022 – Present</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label" data-i18n="about-location">Location</span>
+                                <span class="info-val" data-i18n="about-location-val">Sakaka, Al Jawf, Saudi Arabia</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label" data-i18n="about-email">Email</span>
+                                <span class="info-val"><a href="mailto:ahmedrefaat11996@gmail.com">ahmedrefaat11996@gmail.com</a></span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label" data-i18n="about-phone">Phone</span>
+                                <span class="info-val"><a href="tel:+966510571307" dir="ltr">+966 510 571 307</a></span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-text-content">
+                        <div class="philosophy-quote glass-card">
+                            <i class="fa-solid fa-quote-left quote-icon"></i>
+                            <h4 data-i18n="about-philosophy-title">Core Philosophy</h4>
+                            <p data-i18n="about-philosophy-text">
+                                My professional philosophy centers on absolute accuracy and integrity in all financial operations. I believe in continuous learning to stay ahead in a dynamic regulatory environment, maximizing financial efficiency, and providing clear, data-driven insights that support better business decisions and foster long-term organizational growth.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Core Expertise Section -->
+        <section id="expertise" class="expertise-section scroll-reveal">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-subtitle" data-i18n="expertise-subtitle">What I Do Best</span>
+                    <h2 class="section-title" data-i18n="expertise-title">Core Expertise</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="expertise-grid">
+                    <!-- Card 1 -->
+                    <div class="expertise-card glass-card hover-lift">
+                        <div class="exp-icon-wrapper">
+                            <i class="fa-solid fa-chart-line"></i>
+                        </div>
+                        <h3 class="exp-card-title" data-i18n="exp-title-1">Financial Reporting</h3>
+                        <p class="exp-card-desc" data-i18n="exp-desc-1">Preparing comprehensive balance sheets, income statements, and cash flow reports that accurately reflect organizational financial positions.</p>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="expertise-card glass-card hover-lift">
+                        <div class="exp-icon-wrapper">
+                            <i class="fa-solid fa-file-invoice-dollar"></i>
+                        </div>
+                        <h3 class="exp-card-title" data-i18n="exp-title-2">Payroll Processing</h3>
+                        <p class="exp-card-desc" data-i18n="exp-desc-2">Managing employee payroll calculations, benefits, social insurance deductions, and compliance with local labor regulations.</p>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="expertise-card glass-card hover-lift">
+                        <div class="exp-icon-wrapper">
+                            <i class="fa-solid fa-network-wired"></i>
+                        </div>
+                        <h3 class="exp-card-title" data-i18n="exp-title-3">Microsoft Dynamics ERP</h3>
+                        <p class="exp-card-desc" data-i18n="exp-desc-3">Utilizing and custom managing enterprise resource planning modules to automate and streamline general ledgers and operational records.</p>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="expertise-card glass-card hover-lift">
+                        <div class="exp-icon-wrapper">
+                            <i class="fa-solid fa-folder-open"></i>
+                        </div>
+                        <h3 class="exp-card-title" data-i18n="exp-title-4">Financial Documentation</h3>
+                        <p class="exp-card-desc" data-i18n="exp-desc-4">Ensuring precise archiving, matching, and preparation of auditing-ready receipts, journals, and reconciliation files.</p>
+                    </div>
+
+                    <!-- Card 5 -->
+                    <div class="expertise-card glass-card hover-lift">
+                        <div class="exp-icon-wrapper">
+                            <i class="fa-solid fa-sliders"></i>
+                        </div>
+                        <h3 class="exp-card-title" data-i18n="exp-title-5">Administrative Operations</h3>
+                        <p class="exp-card-desc" data-i18n="exp-desc-5">Coordinating office administration duties, procurement logistics, and facilitating inter-departmental communications.</p>
+                    </div>
+
+                    <!-- Card 6 -->
+                    <div class="expertise-card glass-card hover-lift">
+                        <div class="exp-icon-wrapper">
+                            <i class="fa-solid fa-laptop-code"></i>
+                        </div>
+                        <h3 class="exp-card-title" data-i18n="exp-title-6">Microsoft Office Productivity</h3>
+                        <p class="exp-card-desc" data-i18n="exp-desc-6">Advanced application of spreadsheet systems (Excel formulas, pivots, VLOOKUPs) and database synchronization for financial reporting.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Core Skills Section -->
+        <section id="skills" class="skills-section scroll-reveal">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-subtitle" data-i18n="skills-subtitle">Professional Toolkit</span>
+                    <h2 class="section-title" data-i18n="skills-title">Core Skills</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Accounting Skills -->
+                    <div class="skill-category-card glass-card">
+                        <div class="category-header">
+                            <i class="fa-solid fa-vault category-icon"></i>
+                            <h3 data-i18n="skills-cat-accounting">Accounting & Finance</h3>
+                        </div>
+                        <ul class="skill-tags">
+                            <li data-i18n="tag-fin-rep">Financial Reporting</li>
+                            <li data-i18n="tag-gen-led">General Ledger</li>
+                            <li data-i18n="tag-payroll">Payroll</li>
+                            <li data-i18n="tag-ap">Accounts Payable</li>
+                            <li data-i18n="tag-ar">Accounts Receivable</li>
+                            <li data-i18n="tag-bank-rec">Bank Reconciliation</li>
+                            <li data-i18n="tag-petty">Petty Cash</li>
+                            <li data-i18n="tag-admin-ops">Administrative Operations</li>
+                        </ul>
+                    </div>
+
+                    <!-- ERP & Software -->
+                    <div class="skill-category-card glass-card">
+                        <div class="category-header">
+                            <i class="fa-solid fa-server category-icon"></i>
+                            <h3 data-i18n="skills-cat-erp">ERP & Software</h3>
+                        </div>
+                        <ul class="skill-tags">
+                            <li data-i18n="tag-ms-dynamics">Microsoft Dynamics</li>
+                            <li data-i18n="tag-dentic">Dentic Medical ERP</li>
+                        </ul>
+                    </div>
+
+                    <!-- Microsoft Office -->
+                    <div class="skill-category-card glass-card">
+                        <div class="category-header">
+                            <i class="fa-solid fa-file-excel category-icon"></i>
+                            <h3 data-i18n="skills-cat-office">Microsoft Office</h3>
+                        </div>
+                        <ul class="skill-tags">
+                            <li data-i18n="tag-excel">Microsoft Excel (Advanced)</li>
+                            <li data-i18n="tag-word">Microsoft Word</li>
+                            <li data-i18n="tag-outlook">Microsoft Outlook</li>
+                            <li data-i18n="tag-powerpoint">Microsoft PowerPoint</li>
+                        </ul>
+                    </div>
+
+                    <!-- Professional & Soft Skills -->
+                    <div class="skill-category-card glass-card">
+                        <div class="category-header">
+                            <i class="fa-solid fa-users-gear category-icon"></i>
+                            <h3 data-i18n="skills-cat-soft">Professional Skills</h3>
+                        </div>
+                        <ul class="skill-tags">
+                            <li data-i18n="tag-analytic">Analytical Thinking</li>
+                            <li data-i18n="tag-detail">Attention to Detail</li>
+                            <li data-i18n="tag-time">Time Management</li>
+                            <li data-i18n="tag-comm">Communication</li>
+                            <li data-i18n="tag-team">Teamwork</li>
+                            <li data-i18n="tag-problem">Problem Solving</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Professional Experience Section -->
+        <section id="experience" class="experience-section scroll-reveal">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-subtitle" data-i18n="experience-subtitle">Career Path</span>
+                    <h2 class="section-title" data-i18n="experience-title">Work Experience</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="timeline-container">
+                    <div class="timeline-line"></div>
+                    
+                    <!-- Timeline Item 3 (Newest - June 2023 – Present) -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date" data-i18n="exp3-date">June 2023 – Present</div>
+                        
+                        <div class="timeline-content glass-card">
+                            <div class="experience-header">
+                                <div>
+                                    <h3 class="exp-role" data-i18n="exp3-role">Accountant</h3>
+                                    <span class="exp-company" data-i18n="exp3-company">SATC (Al Sebq Al Arabi Trading & Contracting)</span>
+                                </div>
+                                <span class="exp-location-tag"><i class="fa-solid fa-location-dot"></i> <span data-i18n="exp3-loc">Saudi Arabia</span></span>
+                            </div>
+                            
+                            <ul class="experience-details">
+                                <li data-i18n="exp3-bullet-1">Manage daily accounting operations and prepare general ledger journal entries with extreme attention to detail.</li>
+                                <li data-i18n="exp3-bullet-2">Prepare monthly and annual financial statements and reporting packages to help executives assess business performance.</li>
+                                <li data-i18n="exp3-bullet-3">Utilize Microsoft Dynamics ERP to coordinate accounts receivable, accounts payable, client balances, and vendor audits.</li>
+                                <li data-i18n="exp3-bullet-4">Oversee employee payroll administration, benefits, and deductions compliant with Saudi labor regulations.</li>
+                                <li data-i18n="exp3-bullet-5">Perform bank reconciliation processes and audit petty cash disbursements, reducing operational variances.</li>
+                                <li data-i18n="exp3-bullet-6">Provide administrative support and ensure structured, audit-ready archiving of financial receipts and invoices.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 2 (Middle - June 2022 – June 2023) -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date" data-i18n="exp2-date">June 2022 – June 2023</div>
+                        
+                        <div class="timeline-content glass-card">
+                            <div class="experience-header">
+                                <div>
+                                    <h3 class="exp-role" data-i18n="exp2-role">Accountant (Transportation Sector)</h3>
+                                    <span class="exp-company" data-i18n="exp2-company">SATC (Al Sebq Al Arabi Trading & Contracting)</span>
+                                </div>
+                                <span class="exp-location-tag"><i class="fa-solid fa-location-dot"></i> <span data-i18n="exp2-loc">Saudi Arabia</span></span>
+                            </div>
+                            
+                            <ul class="experience-details">
+                                <li data-i18n="exp2-bullet-1">Manage all procurement operations specifically for the transportation division, ensuring cost efficiency.</li>
+                                <li data-i18n="exp2-bullet-2">Utilize Microsoft Dynamics ERP to issue purchase orders, record journal entries, and track logistics expenses.</li>
+                                <li data-i18n="exp2-bullet-3">Maintain and reconcile petty cash funds, and audit invoices to ensure complete compliance and audit readiness.</li>
+                                <li data-i18n="exp2-bullet-4">Provide comprehensive administrative support and archive financial and operational records for the transport division.</li>
+                                <li data-i18n="exp2-bullet-5">Oversee and coordinate logistics, transport schedules, and resource planning for the division.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 1 (Oldest - January 2021 – June 2022) -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date" data-i18n="exp1-date">January 2021 – June 2022</div>
+                        
+                        <div class="timeline-content glass-card">
+                            <div class="experience-header">
+                                <div>
+                                    <h3 class="exp-role" data-i18n="exp1-role">Sales Representative</h3>
+                                    <span class="exp-company" data-i18n="exp1-company">Tashyeed Al Sharq for Furniture</span>
+                                </div>
+                                <span class="exp-location-tag"><i class="fa-solid fa-location-dot"></i> <span data-i18n="exp1-loc">Saudi Arabia</span></span>
+                            </div>
+                            
+                            <ul class="experience-details">
+                                <li data-i18n="exp1-bullet-1">Perform field marketing operations for the company to expand market reach and discover new retail opportunities.</li>
+                                <li data-i18n="exp1-bullet-2">Prepare price quotations and formal proposals for retail and commercial clients.</li>
+                                <li data-i18n="exp1-bullet-3">Establish communication channels, follow up with customers, and resolve potential client issues.</li>
+                                <li data-i18n="exp1-bullet-4">Support clients before and after sales, delivering high-quality customer care and securing repeat business.</li>
+                                <li data-i18n="exp1-bullet-5">Work under pressure, achieve sales targets, and effectively handle market competition.</li>
+                                <li data-i18n="exp1-bullet-6">Persuade, negotiate, showcase product advantages, and professionally address client objections.</li>
+                                <li data-i18n="exp1-bullet-7">Prepare detailed sales reports and analyze performance results to optimize sales strategies.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education & Certifications Section -->
+        <section id="edu-certs" class="edu-certs-section scroll-reveal">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-subtitle" data-i18n="edu-subtitle">Degrees & Credentials</span>
+                    <h2 class="section-title" data-i18n="edu-title">Education & Certifications</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="edu-certs-grid">
+                    <!-- Education -->
+                    <div class="edu-column">
+                        <h3 class="column-title"><i class="fa-solid fa-graduation-cap"></i> <span data-i18n="edu-column-title">Education</span></h3>
+                        <div class="edu-card glass-card">
+                            <div class="edu-year">2014 – 2018</div>
+                            <h4 class="edu-degree" data-i18n="edu-degree">Bachelor of Commerce</h4>
+                            <span class="edu-univ" data-i18n="edu-univ">Faculty of Commerce, Mansoura University</span>
+                            <p class="edu-desc" data-i18n="edu-desc">Specialized in Accounting and Business Finance, receiving strong academic grounding in ledger management, auditing principles, and corporate finance.</p>
+                        </div>
+
+                        <!-- Languages Sub-section inside Education/Certs grid -->
+                        <h3 class="column-title language-title-spacing"><i class="fa-solid fa-language"></i> <span data-i18n="lang-column-title">Languages</span></h3>
+                        <div class="lang-card glass-card">
+                            <div class="lang-progress-wrapper">
+                                <div class="lang-item">
+                                    <div class="lang-info">
+                                        <span class="lang-name" data-i18n="lang-arabic">Arabic</span>
+                                        <span class="lang-level" data-i18n="lang-native">Native</span>
+                                    </div>
+                                    <div class="progress-bar-container">
+                                        <div class="progress-bar" style="width: 100%"></div>
+                                    </div>
+                                </div>
+                                <div class="lang-item">
+                                    <div class="lang-info">
+                                        <span class="lang-name" data-i18n="lang-english">English</span>
+                                        <span class="lang-level" data-i18n="lang-proficient">Good Working Proficiency</span>
+                                    </div>
+                                    <div class="progress-bar-container">
+                                        <div class="progress-bar" style="width: 80%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Certifications -->
+                    <div class="certs-column">
+                        <h3 class="column-title"><i class="fa-solid fa-certificate"></i> <span data-i18n="certs-column-title">Professional Certifications</span></h3>
+                        
+                        <div class="cert-item-card glass-card hover-lift">
+                            <div class="cert-icon-box">
+                                <i class="fa-solid fa-award"></i>
+                            </div>
+                            <div class="cert-details">
+                                <h4 class="cert-name" data-i18n="cert-pfa">Professional Financial Accountant (PFA)</h4>
+                                <span class="cert-issuer" data-i18n="cert-pfa-desc">Comprehensive certification covering advanced financial accounting, taxation, and budgeting.</span>
+                            </div>
+                        </div>
+
+                        <div class="cert-item-card glass-card hover-lift">
+                            <div class="cert-icon-box">
+                                <i class="fa-solid fa-file-excel"></i>
+                            </div>
+                            <div class="cert-details">
+                                <h4 class="cert-name" data-i18n="cert-excel">Advanced Microsoft Excel</h4>
+                                <span class="cert-issuer" data-i18n="cert-excel-desc">Deep dive into logic formulations, lookups, pivots, dashboards, and automated financial templates.</span>
+                            </div>
+                        </div>
+
+                        <div class="cert-item-card glass-card hover-lift">
+                            <div class="cert-icon-box">
+                                <i class="fa-solid fa-display"></i>
+                            </div>
+                            <div class="cert-details">
+                                <h4 class="cert-name" data-i18n="cert-icdl">ICDL (International Computer Driving License)</h4>
+                                <span class="cert-issuer" data-i18n="cert-icdl-desc">Validation of essential digital computing, database entry, and word processing skills.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section scroll-reveal">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-subtitle" data-i18n="contact-subtitle">Get in Touch</span>
+                    <h2 class="section-title" data-i18n="contact-title">Contact Me</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info-column">
+                        <!-- Card 1 -->
+                        <div class="contact-detail-card glass-card hover-lift">
+                            <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div>
+                                <h4 class="contact-label" data-i18n="contact-email-lbl">Email</h4>
+                                <a href="mailto:ahmedrefaat11996@gmail.com" class="contact-link">ahmedrefaat11996@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <!-- Card 2 -->
+                        <div class="contact-detail-card glass-card hover-lift">
+                            <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div>
+                                <h4 class="contact-label" data-i18n="contact-phone-lbl">Phone</h4>
+                                <a href="tel:+966510571307" class="contact-link" dir="ltr">+966 510 571 307</a>
+                            </div>
+                        </div>
+
+                        <!-- Card 3 -->
+                        <div class="contact-detail-card glass-card hover-lift">
+                            <div class="contact-icon"><i class="fa-brands fa-whatsapp"></i></div>
+                            <div>
+                                <h4 class="contact-label" data-i18n="contact-whatsapp-lbl">WhatsApp</h4>
+                                <a href="https://wa.me/966510571307" target="_blank" rel="noopener noreferrer" class="contact-link" dir="ltr">+966 510 571 307</a>
+                            </div>
+                        </div>
+
+                        <!-- Card 4 -->
+                        <div class="contact-detail-card glass-card hover-lift">
+                            <div class="contact-icon"><i class="fa-brands fa-linkedin"></i></div>
+                            <div>
+                                <h4 class="contact-label" data-i18n="contact-linkedin-lbl">LinkedIn</h4>
+                                <a href="https://www.linkedin.com/in/ahmed-refaat-11b2511a5" target="_blank" rel="noopener noreferrer" class="contact-link">Ahmed Refaat</a>
+                            </div>
+                        </div>
+
+                        <!-- Card 5 -->
+                        <div class="contact-detail-card glass-card hover-lift">
+                            <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div>
+                                <h4 class="contact-label" data-i18n="contact-location-lbl">Location</h4>
+                                <span class="contact-text" data-i18n="contact-location-val">Sakaka, Al Jawf, Saudi Arabia</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-card glass-card">
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-group">
+                                <label for="form-name" data-i18n="form-name">Your Name</label>
+                                <input type="text" id="form-name" required placeholder="e.g. John Doe">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="form-email" data-i18n="form-email">Your Email</label>
+                                <input type="email" id="form-email" required placeholder="e.g. john@example.com">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="form-subject" data-i18n="form-subject">Subject</label>
+                                <input type="text" id="form-subject" required placeholder="e.g. Work Opportunity">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="form-message" data-i18n="form-message">Message</label>
+                                <textarea id="form-message" rows="5" required placeholder="Write your message here..."></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn">
+                                <span class="btn-text" data-i18n="form-submit">Send Message</span>
+                                <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+                        </form>
+                        <div id="form-feedback" class="form-feedback hidden"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-info">
+                <a href="#home" class="logo">
+                    <span class="logo-icon"><i class="fa-solid fa-calculator"></i></span>
+                    <span class="logo-text">AR<span class="accent">.</span></span>
+                </a>
+                <p class="footer-desc" data-i18n="footer-desc">Professional accountant specialized in financial efficiency and corporate decision support.</p>
+            </div>
+            
+            <div class="footer-socials">
+                <a href="https://www.linkedin.com/in/ahmed-refaat-11b2511a5" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="tel:+966510571307" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+                <a href="mailto:ahmedrefaat11996@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                <a href="https://wa.me/966510571307" target="_blank" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="copyright-year">2026</span> <span data-i18n="footer-copy">Ahmed Refaat Elsayed. All rights reserved.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="back-to-top" aria-label="Back to Top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>
